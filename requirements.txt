@@ -1,0 +1,15 @@
+
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+asyncpg
+pydantic
+pydantic-settings
+python-dotenv
+langchain-google-genai
+langgraph
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+requests
